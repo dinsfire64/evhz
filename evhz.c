@@ -115,7 +115,8 @@ int main(int argc, char *argv[]) {
                 continue;
             }
 
-            if(event.type == EV_REL || event.type == EV_ABS) {
+            //allow all events to show.
+            if(1) {
                 unsigned long long time, timediff;
                 unsigned hz = 0;
 
